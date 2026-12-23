@@ -61,7 +61,7 @@ export async function POST(request: Request) {
       return NextResponse.json(
         {
           error:
-            "Email service is not configured yet. Please add GMAIL_APP_PASSWORD in your environment variables, or use the Copy Email button.",
+            "Gmail service is not configured yet. Please add GMAIL_APP_PASSWORD in your environment variables, or use the Copy Email button.",
         },
         { status: 503 }
       );
