@@ -47,9 +47,7 @@ export function Navbar() {
         <div className="hidden items-center gap-3 md:flex">
           <a
             href={PERSONAL_INFO.cvUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            download
+            download="Abhilash_Thilakshana_CV.pdf"
             className="inline-flex items-center gap-2 rounded-lg border border-cyan-400/30 bg-cyan-400/10 px-3.5 py-1.5 font-mono text-xs font-medium text-cyan-300 transition-all hover:border-cyan-400/60 hover:bg-cyan-400/20 hover:text-cyan-100"
           >
             <Download className="h-3.5 w-3.5" aria-hidden="true" />
@@ -96,9 +94,7 @@ export function Navbar() {
           <div className="mt-3 border-t border-white/10 pt-3">
             <a
               href={PERSONAL_INFO.cvUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              download
+              download="Abhilash_Thilakshana_CV.pdf"
               onClick={() => setMobileOpen(false)}
               className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-cyan-400/30 bg-cyan-400/10 px-4 py-2.5 font-mono text-xs font-medium text-cyan-300 transition-colors hover:bg-cyan-400/20"
             >

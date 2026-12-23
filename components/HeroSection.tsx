@@ -51,9 +51,7 @@ export function HeroSection() {
 
           <a
             href={PERSONAL_INFO.cvUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            download
+            download="Abhilash_Thilakshana_CV.pdf"
             className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/[0.04] px-6 py-3 text-sm font-semibold text-slate-100 backdrop-blur-md transition-all hover:border-cyan-400/50 hover:bg-white/[0.08] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400"
           >
             <Download className="h-4 w-4 text-cyan-400" aria-hidden="true" />
