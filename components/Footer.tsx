@@ -2,13 +2,11 @@ import { ArrowUp, Github } from "lucide-react";
 import { PERSONAL_INFO } from "@/data/portfolio";
 
 export function Footer() {
-  const currentYear = new Date().getFullYear();
-
   return (
     <footer className="border-t border-white/10 bg-[#080B13]/80">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 py-8 text-center sm:flex-row sm:px-8 sm:text-left">
         <p className="font-mono text-xs text-slate-400">
-          &copy;{PERSONAL_INFO.fullName}
+          &copy; {PERSONAL_INFO.fullName}
         </p>
 
         <div className="flex items-center gap-4">
