@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="50%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#083344"/>
+    </linearGradient>
+    <radialGradient id="portal" cx="50%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#portal)"/>
+  <!-- 3D Corridor Portals -->
+  <rect x="240" y="110" width="800" height="500" rx="18" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="360" y="175" width="560" height="360" rx="14" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="465" y="232" width="350" height="236" rx="12" stroke="#34D399" stroke-opacity="0.5" stroke-width="2"/>
+  <rect x="550" y="280" width="180" height="132" rx="10" stroke="#67E8F9" stroke-opacity="0.7" stroke-width="2"/>
+  <!-- Floating glowing relic crystal -->
+  <polygon points="640,260 694,344 640,428 586,344" fill="#34D399" fill-opacity="0.25" stroke="#6EE7B7" stroke-width="2.5"/>
+  <polygon points="640,290 672,344 640,398 608,344" fill="#22D3EE" fill-opacity="0.3" stroke="#A5F3FC" stroke-width="1.5"/>
+  <!-- Runner lane dividers -->
+  <line x1="550" y1="412" x2="290" y2="720" stroke="#22D3EE" stroke-opacity="0.4" stroke-width="2"/>
+  <line x1="640" y1="412" x2="640" y2="720" stroke="#34D399" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="14 12"/>
+  <line x1="730" y1="412" x2="990" y2="720" stroke="#22D3EE" stroke-opacity="0.4" stroke-width="2"/>
+  <!-- HUD Badges -->
+  <rect x="64" y="56" width="278" height="36" rx="18" fill="#0B0F19" fill-opacity="0.85" stroke="#34D399" stroke-opacity="0.45"/>
+  <circle cx="88" cy="74" r="5" fill="#34D399"/>
+  <text x="106" y="79" fill="#E2E8F0" font-family="monospace" font-size="14" font-weight="600">REACT 19 // THREE.JS + R3F</text>
+  <rect x="64" y="600" width="420" height="60" rx="12" fill="#0B0F19" fill-opacity="0.82" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="86" y="626" fill="#34D399" font-family="monospace" font-size="13" letter-spacing="2">POST-PROCESSING // ZUSTAND + PLAYWRIGHT</text>
+  <text x="86" y="648" fill="#F8FAFC" font-family="sans-serif" font-size="19" font-weight="600">Relic Rush — 3D Browser Endless Runner</text>
+</svg>
