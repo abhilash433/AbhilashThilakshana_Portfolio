@@ -83,7 +83,7 @@ export const NAV_LINKS: NavLink[] = [
 
 export const PERSONAL_INFO = {
   fullName: "Abhilash Thilakshana",
-  navBrand: "abhilash.dev",
+  navBrand: "abhilash.me",
   avatar: "/images/profile.jpg",
   avatarAlt: "Portrait of Abhilash Thilakshana",
   role: "Computer Science Graduate | AI, Full-Stack & Game Developer",
